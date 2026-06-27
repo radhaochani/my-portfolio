@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radha's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="navbar">
+        <div class="logo">Radha's <span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-item active" onclick="switchTab('home')">Home</a></li>
+            <li><a href="#" class="nav-item" onclick="switchTab('about')">About</a></li>
+            <li><a href="#" class="nav-item" onclick="switchTab('skills')">Skills</a></li>
+            <li><a href="#" class="nav-item" onclick="switchTab('projects')">Projects</a></li>
+            <li><a href="#" class="nav-item" onclick="switchTab('contact')">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()">
+            <i class="fas fa-moon"></i>
+        </button>
+    </nav>
+
+    <div class="portfolio-container">
+        
+        <main class="left-section">
+            
+            <section id="home" class="tab-content active-tab">
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="highlight-text">Radha Ochani</span> 👋</h1>
+                    <h2 class="glow-text">Frontend Developer</h2>
+                    <p>I build beautiful and responsive web experiences.</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="switchTab('projects')">View My Work <i class="fas fa-arrow-right"></i></button>
+                        <a href="RADHA-CV.docx" download="RADHA-CV.docx">
+    <button class="btn btn-secondary">Download CV <i class="fas fa-download"></i></button>
+</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="tab-content">
+                <div class="content-card animate-fade">
+                    <h2 class="section-title">About Me</h2>
+                    <p>I'm a passionate Frontend Developer and Java learner. I love creating modern, responsive, and user-friendly websites. Always curious to learn new technologies and improve my skills.</p>
+                    <div class="about-grid">
+                        <div class="info-box"><i class="fas fa-graduation-cap"></i> BSCS Student</div>
+                        <div class="info-box"><i class="fas fa-code"></i> Frontend Developer</div>
+                        <div class="info-box"><i class="fas fa-mug-hot"></i> Java Learner</div>
+                        <div class="info-box"><i class="fas fa-rocket"></i> Always Learning</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="tab-content">
+                <div class="content-card animate-fade">
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="skills-container">
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>HTML</span><span>90%</span></div>
+                            <div class="bar"><div class="progress progress-html"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>CSS</span><span>80%</span></div>
+                            <div class="bar"><div class="progress progress-css"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>JavaScript</span><span>75%</span></div>
+                            <div class="bar"><div class="progress progress-js"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Java</span><span>70%</span></div>
+                            <div class="bar"><div class="progress progress-java"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="tab-content">
+                <div class="content-card animate-fade">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <h3>Calculator</h3>
+                            <p>A simple calculator using HTML, CSS & JS</p>
+                        </div>
+                        <div class="project-card">
+                            <h3>JAVA Code Analyzer</h3>
+                            <p>A Java syntax analyzer web project that detects over 20 structural and syntax errors dynamically.</p>
+        
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="tab-content">
+                <div class="content-card animate-fade">
+                    <h2 class="section-title">Contact Me</h2>
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+
+        <aside class="right-section">
+            <div class="avatar-wrapper">
+                <img src="my avatar.png" alt="Radha Avatar" class="avatar-img">
+                <div class="neon-glow-circle"></div>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
